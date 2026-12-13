@@ -7,8 +7,8 @@
   },
   "aviso": {
     "ativo": true,
-    "titulo": "Aviso de teste",
-    "mensagem": "JhowModsOfc é lindo né? estou apenas testando a script kkk."
+    "titulo": "Novidade!",
+    "mensagem": "1. Sistema de Backup Híbrido em 3 Passos (Documentos e Nuvem Google)\n2. Firebase Crashlytics + NDK (C/C++ .so)\n3. Controle Remoto JSON via GitHub (apkonline.json)\n4. Botões de Copiar IP e Compartilhar com Amigos\n5. Configurações Padrão Ajustadas (Teclado, VOIP, Chat, FPS e Mira)"
   },
   "downloads": {
     "apk_url": "https://www.dropbox.com/scl/fi/ltun6b6gu3jr5zvlnrkg3/sampupdate.apk?rlkey=22r0jgil07uil1bx9lxdu6r05&st=s7fgmk6k&dl=1",
