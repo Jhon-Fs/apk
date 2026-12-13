@@ -1,2 +1,4 @@
 LigarApk=sim
 version=V1.4
+apk_url=https://www.dropbox.com/scl/fi/ltun6b6gu3jr5zvlnrkg3/sampupdate.apk?rlkey=22r0jgil07uil1bx9lxdu6r05&st=s7fgmk6k&dl=1
+data_url=https://www.dropbox.com/scl/fi/3o1y045xln6wr0y9k5h9s/DATA-MOBILE.zip?rlkey=7bn63gpqczz29bjqqy86nt7fr&st=a6v6ojlo&dl=1
